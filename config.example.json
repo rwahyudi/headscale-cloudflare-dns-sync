@@ -1,0 +1,18 @@
+{
+  "zone_id": "replace-with-cloudflare-zone-id",
+  "zone_name": "labnetwork.com",
+  "domain_suffix": "mesh.labnetwork.com",
+  "api_token": "",
+  "headscale_command": "podman",
+  "headscale_args": [
+    "exec",
+    "headscale",
+    "headscale",
+    "nodes",
+    "list",
+    "--output",
+    "json"
+  ],
+  "include_ipv6": true,
+  "allow_empty_nodes": false
+}

@@ -1,0 +1,5 @@
+# Keep the real settings and credentials out of source control.
+config.json
+*.local.json
+/headscale-cloudflare-dns-sync
+/coverage.out
