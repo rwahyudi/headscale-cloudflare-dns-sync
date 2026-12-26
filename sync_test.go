@@ -123,3 +123,12 @@ func TestConfigRejectsInvalidDNSNames(t *testing.T) {
 		t.Fatal("expected invalid suffix to be rejected")
 	}
 }
+
+func TestConfigAcceptsCustomZoneAndSuffix(t *testing.T) {
+	cfg := testConfig()
+	cfg.ZoneName = "custom.example"
+	cfg.DomainSuffix = "mesh.custom.example"
+	if err := cfg.validate(); err != nil {
+		t.Fatalf("expected custom zone config to be accepted, got %v", err)
+	}
+}

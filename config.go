@@ -79,9 +79,6 @@ func (c Config) validate() error {
 	if suffix != zone && !strings.HasSuffix(suffix, "."+zone) {
 		return fmt.Errorf("domain_suffix %q must be the zone name %q or a subdomain of it", suffix, zone)
 	}
-	if strings.Contains(suffix, "rwahyudi.com") {
-		return errors.New("public example settings must not contain rwahyudi.com")
-	}
 	return nil
 }
 
